@@ -17,12 +17,12 @@
 
 <main><div class="wrap doc">
   <h1>Quillway support</h1>
-  <p class="meta">Last updated 14 November 2026</p>
-  <p class="lede">Most missed drives happen because the phone stopped the app in the background. The fix is usually one or two settings, listed below for each phone maker.</p>
+  <p class="meta">Last updated 28 November 2026</p>
+  <p class="lede">Most missed drives happen because the phone stopped the app in the background. The settings below can help. They are listed for each phone maker.</p>
 
   <div class="summary">
     <strong>Start with the health check.</strong>
-    <p>Open the app. The health check at the top of the home screen turns red when something will stop drives from being recorded, and tells you how to fix it. When every item is green, the app is set up correctly.</p>
+    <p>Open the app and go to Settings › About › Health check. It shows what may stop drives from being recorded and how to fix it.</p>
   </div>
 
   <nav class="toc" aria-label="On this page">
@@ -36,7 +36,7 @@
   </nav>
 
   <h2 id="android">Android: phone maker battery settings</h2>
-  <p>Many Android phones have their own battery manager on top of Android's, and it can stop apps running in the background, sometimes for hours. Android doesn't let apps read these settings, so you need to set them yourself, once. Pick your phone:</p>
+  <p>Many Android phones have their own battery manager on top of Android's, and it can stop apps running in the background, sometimes for hours. Android doesn't let apps read these settings, so Quillway can't check them for you. Names and places can differ by model and system version. If you can't find a setting, skip it. Pick your phone:</p>
   <ul class="jump">
     <li><a href="#oneplus">OnePlus / OPPO / realme</a></li>
     <li><a href="#samsung">Samsung</a></li>
@@ -50,12 +50,12 @@
   <section id="oneplus">
     <h3>OnePlus, OPPO and realme (ColorOS / OxygenOS)</h3>
     <ol>
-      <li>Settings › Apps › App management › Quillway › <strong>Battery usage</strong>: turn on <strong>Allow background activity</strong> (and <strong>Allow foreground activity</strong> if you see it).</li>
-      <li>On the same screen, turn on <strong>Auto launch</strong>. If you see <strong>Allow launch by other apps</strong>, turn it on too.</li>
-      <li>Open Recent apps and lock the Quillway card: tap <strong>⋮</strong> above the card (or pull the card down) › <strong>Lock</strong>. A small lock appears on the card.</li>
+      <li>Settings › Apps › App management › Quillway: turn off <strong>Pause app activity</strong> if you see it.</li>
+      <li>On the same screen, open <strong>Battery usage</strong> and choose <strong>Allow background activity</strong>.</li>
+      <li>Turn on <strong>Auto launch</strong> if you see it.</li>
+      <li>Lock Quillway in Recent apps: press and hold the app's icon above its card, then tap <strong>Lock</strong>. On some versions you pull the card down instead. A lock icon then shows next to the app's name.</li>
     </ol>
-    <div class="check"><strong>Check it worked:</strong> in the app's health check, switch on <em>Done</em> under "Phone maker background settings". If the phone stops the app again later, that item turns red and you'll get a notification.</div>
-    <p class="meta">Tested on a OnePlus 13 with Android 16. Menu names can differ slightly between versions.</p>
+    <p class="meta">Checked on a OnePlus 13 with Android 16. Other models and versions may differ.</p>
   </section>
 
   <section id="samsung">
@@ -65,8 +65,7 @@
       <li>Make sure it isn't listed under <strong>Sleeping apps</strong> or <strong>Deep sleeping apps</strong>.</li>
       <li>Settings › Apps › Quillway › Battery: <strong>Unrestricted</strong>.</li>
     </ol>
-    <div class="check"><strong>Check it worked:</strong> switch on <em>Done</em> under "Phone maker background settings" in the health check. If the phone stops the app again, it turns red.</div>
-    <p class="meta">Steps based on <a href="https://dontkillmyapp.com/samsung">dontkillmyapp.com</a>. If your screens look different, please email a screenshot and this page will be updated.</p>
+    <p class="meta">Steps based on <a href="https://dontkillmyapp.com/samsung">dontkillmyapp.com</a>. If your screens look different, please email us a screenshot.</p>
   </section>
 
   <section id="xiaomi">
@@ -76,8 +75,7 @@
       <li>On the same screen › <strong>Battery saver</strong>: <strong>No restrictions</strong>.</li>
       <li>Open Recent apps and lock the Quillway card (long-press it, or pull it down, and tap the lock).</li>
     </ol>
-    <div class="check"><strong>Check it worked:</strong> switch on <em>Done</em> under "Phone maker background settings" in the health check. If the phone stops the app again, it turns red.</div>
-    <p class="meta">Steps based on <a href="https://dontkillmyapp.com/xiaomi">dontkillmyapp.com</a>. If your screens look different, please email a screenshot and this page will be updated.</p>
+    <p class="meta">Steps based on <a href="https://dontkillmyapp.com/xiaomi">dontkillmyapp.com</a>. If your screens look different, please email us a screenshot.</p>
   </section>
 
   <section id="vivo">
@@ -87,8 +85,7 @@
       <li>i Manager › App manager › <strong>Autostart manager</strong>: Quillway on.</li>
       <li>Open Recent apps and lock the Quillway card.</li>
     </ol>
-    <div class="check"><strong>Check it worked:</strong> switch on <em>Done</em> under "Phone maker background settings" in the health check. If the phone stops the app again, it turns red.</div>
-    <p class="meta">Steps based on <a href="https://dontkillmyapp.com/vivo">dontkillmyapp.com</a>. If your screens look different, please email a screenshot and this page will be updated.</p>
+    <p class="meta">Steps based on <a href="https://dontkillmyapp.com/vivo">dontkillmyapp.com</a>. If your screens look different, please email us a screenshot.</p>
   </section>
 
   <section id="huawei">
@@ -97,14 +94,12 @@
       <li>Settings › Battery › <strong>App launch</strong> › Quillway: choose <strong>Manage manually</strong> and turn on <strong>Auto-launch</strong>, <strong>Secondary launch</strong> and <strong>Run in background</strong>.</li>
       <li>Open Recent apps and pull the Quillway card down to lock it.</li>
     </ol>
-    <div class="check"><strong>Check it worked:</strong> switch on <em>Done</em> under "Phone maker background settings" in the health check. If the phone stops the app again, it turns red.</div>
-    <p class="meta">Steps based on <a href="https://dontkillmyapp.com/huawei">dontkillmyapp.com</a>. If your screens look different, please email a screenshot and this page will be updated.</p>
+    <p class="meta">Steps based on <a href="https://dontkillmyapp.com/huawei">dontkillmyapp.com</a>. If your screens look different, please email us a screenshot.</p>
   </section>
 
   <section id="pixel">
     <h3>Google Pixel</h3>
-    <p>Pixels don't have an extra battery manager. Settings › Apps › Quillway › <strong>App battery usage</strong>: <strong>Unrestricted</strong> is all you need.</p>
-    <div class="check"><strong>Check it worked:</strong> every item in the app's health check is green.</div>
+    <p>Pixels don't have an extra battery manager. Settings › Apps › Quillway › <strong>App battery usage</strong>: choose <strong>Unrestricted</strong>.</p>
   </section>
 
   <section id="other">
@@ -114,7 +109,6 @@
       <li>Allow auto-start or auto launch if your phone has that option.</li>
       <li>Lock the app in Recent apps if your phone lets you.</li>
     </ol>
-    <div class="check"><strong>Check it worked:</strong> if your phone stops the app, the health check shows "Phone maker background settings" in red. Follow the steps there, then switch on <em>Done</em>.</div>
     <p class="meta">Your phone maker may be listed on <a href="https://dontkillmyapp.com/">dontkillmyapp.com</a>.</p>
   </section>
 
@@ -126,26 +120,26 @@
     <li><strong>Notifications</strong>: allowed, so you hear about new drives and problems.</li>
     <li><strong>Background App Refresh</strong>: on. If it's off, the iPhone may not start the app when you drive.</li>
   </ul>
-  <div class="check"><strong>Don't swipe the app away.</strong> If you close Quillway from the app switcher, the iPhone won't reopen it by itself, and drives aren't recorded until you open it again. Leaving it in the background uses very little battery. If the app was closed and your phone moved, you'll see "A drive may be missing" the next time you open it, with the drive ready to add.</div>
-  <p>Low Power Mode can delay recording. The app's Settings › Permissions and the health check tell you when something is off, with a button to fix it.</p>
+  <div class="check"><strong>Don't swipe the app away.</strong> If you close Quillway from the app switcher, the iPhone won't reopen it by itself, and drives aren't recorded until you open it again. If the app was closed and your phone moved, you may see "A drive may be missing" the next time you open it, so you can add the drive.</div>
+  <p>Low Power Mode can delay recording. Settings › Permissions and the health check in the app show settings that are off.</p>
 
   <div class="faq">
     <h2 id="faq">Common questions</h2>
 
     <h3>A drive wasn't recorded. What can I do?</h3>
-    <p>Open the app and look at the health check first. Then look at <strong>Possibly missed</strong>: it lists times when your phone thought you were in a vehicle but no trip was recorded, and you can add the drive from there with one tap. You can also add a trip by hand.</p>
+    <p>Open the app and check the health check first. If Quillway noticed a drive it may have missed, a card on Today lets you add it. You can also tap <strong>+</strong> on Today to add a drive yourself.</p>
 
     <h3>The app says "Your phone stopped Quillway for … hours". What does that mean?</h3>
     <p>Your phone's battery manager shut the app down, and nothing could be recorded until it started again. Drives in that time may be missing. Go through the settings for your phone above. If it keeps happening after that, please get in touch.</p>
 
     <h3>It recorded a drive I wasn't driving</h3>
-    <p>Phones can't always tell a driver from a passenger, or a car from a bus. Mark the trip as <strong>Not my drive</strong> or delete it. It won't count in your reports.</p>
+    <p>Phones can't always tell a driver from a passenger, or a car from a bus. Open the drive and delete it, or mark it <strong>Personal</strong> so it is left out of work reports.</p>
 
     <h3>Do I need to keep the app open?</h3>
-    <p>No. Once it's set up you don't need to open it at all. On Android, please don't use <strong>Force stop</strong>: Android then won't let the app start again until you open it. On some phones, clearing all apps from Recent apps also stops it, which is why locking the card helps. On iPhone, don't swipe the app away from the app switcher, for the same reason.</p>
+    <p>It doesn't need to be on screen, but leave it in Recent apps (Android) or the app switcher (iPhone). Swiping it away can stop recording until you open it again. On Android, don't use <strong>Force stop</strong>: Android then won't let the app start again until you open it. On some phones, clearing all apps from Recent apps also stops it, which is why locking it helps.</p>
 
     <h3>Does it use a lot of battery?</h3>
-    <p>When you aren't driving, the app sleeps and waits for your phone to report movement. It only uses GPS while you're driving and for a short time after you park.</p>
+    <p>When you aren't driving, the app uses low-power location and your phone's motion data to notice when you set off. It uses GPS only while it records a drive and for a short time after you park.</p>
 
     <h3>How do I move to a new phone?</h3>
     <p>Make a backup in the app and save it somewhere you can reach from the new phone, such as iCloud Drive or Google Drive. On the new phone, install the app and restore that backup from the app's backup settings.</p>
@@ -162,7 +156,7 @@
   </div>
 
   <h2 id="contact">Still stuck?</h2>
-  <p>Email <a href="mailto:yujona.studio@gmail.com?subject=Mileage%20Logbook%20help">yujona.studio@gmail.com</a>. It helps to include:</p>
+  <p>Email <a href="mailto:yujona.studio@gmail.com?subject=Quillway%20help">yujona.studio@gmail.com</a>. It helps to include:</p>
   <ul>
     <li>your phone model and Android or iOS version,</li>
     <li>the app version (shown in the app's settings),</li>
