@@ -170,6 +170,12 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 .app-hero { display: grid; gap: 28px 64px; align-items: center; margin-bottom: 16px; }
 .app-hero h1 { font-size: clamp(42px, 6vw, 68px); letter-spacing: -0.04em; line-height: 1; margin-bottom: 18px; }
 .app-hero .lede { margin-bottom: 0; }
+.store-link { margin: 22px 0 0; }
+.store-link a {
+  display: inline-block; text-decoration: none; font-size: 16px; font-weight: 600;
+  padding: 12px 20px; border-radius: 999px; background: var(--ink, currentColor); color: var(--bg, #fff);
+}
+.store-link a:hover { opacity: 0.88; }
 .app-hero .plate { min-height: 0; aspect-ratio: 16 / 10; align-items: center; justify-content: center; padding: 24px; }
 .app-hero .plate .icon { width: 128px; height: 128px; border-radius: 29px; }
 @media (min-width: 900px) {
